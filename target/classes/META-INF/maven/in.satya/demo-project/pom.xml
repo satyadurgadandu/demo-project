@@ -8,7 +8,7 @@
   <!-- ✅ Use Spring Boot Starter Parent -->
   <parent>
     <groupId>org.springframework.boot</groupId>
-    <artifactId>spring-boot-starter-parent</artifactId>
+    <artifactId>spring-boot-starter-parent</artifactId >
     <version>3.2.5</version> <!-- or the version used in your repo -->
     <relativePath/> <!-- lookup parent from Maven Central -->
   </parent>
